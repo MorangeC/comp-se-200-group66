@@ -1,7 +1,7 @@
 import { expect } from 'chai';
 import clamp from '../src/clamp.js';
 
-describe('clamp - AI-GENERATED (Copilot)' () => {
+describe('clamp - AI-GENERATED (Copilot)', () => {
   describe('typical cases', () => {
     it('returns the lower bound when the number is below the range', () => {
       expect(clamp(-10, -5, 5)).to.equal(-5);
