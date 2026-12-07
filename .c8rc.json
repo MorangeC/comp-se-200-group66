@@ -1,0 +1,11 @@
+{
+  "all": true,
+  "src": ["src"],
+  "include": [
+    "src/filter.js", "src/chunk.js", "src/clamp.js", "src/defaultTo.js",
+    "src/ceil.js", "src/isEmpty.js", "src/divide.js", "src/compact.js",
+    "src/countBy.js", "src/add.js"
+  ],
+  "exclude": ["src/.internal/**", "test/**"],
+  "reporter": ["text", "lcov"]
+}
