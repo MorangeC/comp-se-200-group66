@@ -45,3 +45,10 @@ describe('clamp - PLAN-DESIGNED tests (part 1), assumptions NOT supported by JSD
     expect(() => clamp(4, 5, 3)).to.not.throw();
   });
 });
+
+describe('clamp - additional exploratory tests (null bound coerced to 0)', () => {
+  // Not specified by JSDoc. Assumes null is coerced to 0 by the unary +, as the code does.
+  it('null lower bound behaves like 0: clamp(3, null, 5) should return 3', () => {
+    expect(clamp(3, null, 5)).to.equal(3);
+  });
+});
